@@ -332,6 +332,8 @@ udp://177.112.215.133:6969/announce
 
 udp://177.112.215.160:6969/announce
 
+udp://177.112.215.226:6969/announce
+
 udp://177.112.215.4:6969/announce
 
 udp://177.112.215.99:6969/announce
@@ -2735,6 +2737,8 @@ udp://tracker.ex.ua:80/announce
 udp://tracker.exe.in.th:6969/announce
 
 udp://tracker.farted.net:6969/announce
+
+udp://tracker.fastpeer.top:6969/announce
 
 udp://tracker.fatkhoala.org:13710/announce
 
