@@ -688,6 +688,8 @@ udp://190.22.49.98:1337/announce
 
 udp://190.22.55.78:1337/announce
 
+udp://190.22.59.205:1337/announce
+
 udp://191.101.229.236:1337/announce
 
 udp://191.23.121.129:6969/announce
@@ -3304,23 +3306,15 @@ wss://qot.abiir.top/announce
 
 wss://spacetradersapi-chatbox.herokuapp.com/announce
 
-wss://spacetradersapi-chatbox.herokuapp.com:443/announce
-
 wss://tracker.btorrent.xyz/announce
 
-wss://tracker.btorrent.xyz:443/announce
-
 wss://tracker.dnlab.net/announce
-
-wss://tracker.dnlab.net:443/announce
 
 wss://tracker.files.fm:7073/announce
 
 wss://tracker.ghostchu-services.top/announce
 
 wss://tracker.magnetoo.io/announce
-
-wss://tracker.magnetoo.io:443/announce
 
 wss://tracker.openwebtorrent.com/announce
 
@@ -4175,6 +4169,8 @@ http://190.22.34.84:1337/announce
 http://190.22.49.98:1337/announce
 
 http://190.22.55.78:1337/announce
+
+http://190.22.59.205:1337/announce
 
 http://191.23.121.129:6969/announce
 
@@ -5621,6 +5617,8 @@ http://sound-park.world:443/announce
 http://sparkle.ghostchu-services.top:443/announce
 
 http://speedtest.iperson.xyz:6969/announce
+
+http://static.nyap2p.com:8080/announce
 
 http://sugoi.pomf.se/announce
 
@@ -7197,6 +7195,8 @@ https://trunker.ghostchu-services.top/announce
 https://ttk.pp.ua/announce
 
 https://ttracker.just-h.party/announce
+
+https://tycho.sytes.net/announce
 
 https://voxhost.fr/announce
 
