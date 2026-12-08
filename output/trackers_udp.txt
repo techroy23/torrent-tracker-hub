@@ -1610,6 +1610,8 @@ udp://85.121.5.80:6969/announce
 
 udp://85.159.231.214:1212/announce
 
+udp://85.17.12.232:6969/announce
+
 udp://85.17.19.180:80/announce
 
 udp://85.17.55.112:6969/announce
