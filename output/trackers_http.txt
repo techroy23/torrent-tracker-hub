@@ -240,8 +240,6 @@ http://123.245.62.39:6969/announce
 
 http://123.245.62.3:6969/announce
 
-http://123.245.62.40:6969/announce
-
 http://123.245.62.41:6969/announce
 
 http://123.245.62.47:6969/announce
@@ -603,6 +601,8 @@ http://179.118.129.194:6969/announce
 http://179.118.132.77:6969/announce
 
 http://179.118.133.224:6969/announce
+
+http://179.118.133.24:6969/announce
 
 http://179.146.54.147:6969/announce
 
