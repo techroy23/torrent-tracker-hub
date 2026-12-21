@@ -120,6 +120,8 @@ udp://120.78.150.131:6969/announce
 
 udp://121.199.16.229:6969/announce
 
+udp://123.245.62.40:6969/announce
+
 udp://123.245.62.58:6969/announce
 
 udp://123.245.62.62:6969/announce
@@ -431,6 +433,8 @@ udp://177.27.223.184:6969/announce
 udp://177.27.223.186:6969/announce
 
 udp://177.32.238.49:6969/announce
+
+udp://177.68.44.239:6969/announce
 
 udp://178.128.94.74:6969/announce
 
@@ -3936,6 +3940,8 @@ http://177.27.223.186:6969/announce
 
 http://177.68.44.127:6969/announce
 
+http://177.68.44.239:6969/announce
+
 http://178.162.242.56:6969/announce
 
 http://178.175.143.27/announce
@@ -6345,6 +6351,8 @@ http://widemus.de:6969/announce
 http://wtorrent.manalejandro.com:443/announce
 
 http://www.all4nothin.net/announce
+
+http://www.all4nothin.net/announce.php
 
 http://www.ansktracker.net/announce
 
