@@ -2350,6 +2350,8 @@ http://taciturn-shadow.spb.ru:6969/announce
 
 http://tehconnection.eu:2790/announce
 
+http://teju4nkpyit6uwwgcrvnl44zsx7jbcbkl6bj3zua2h6lu76doayq.b32.i2p/announce
+
 http://thebytestore.co.uk:6969/announce
 
 http://thetracker.org/announce

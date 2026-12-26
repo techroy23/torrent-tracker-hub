@@ -2,6 +2,8 @@ udp://0205.uptm.ch:6969/announce
 
 udp://10.rarbg.com:6969/announce
 
+udp://100.53.183.248:810/announce
+
 udp://101.99.91.160:6969/announce
 
 udp://101.99.94.187:6969/announce
@@ -2513,6 +2515,8 @@ udp://tamas3.ynh.fr:6969/announce
 udp://tc.animereactor.ru:8082/announce
 
 udp://tcq.zhuqiy.eu.org:25091/announce
+
+udp://teju4nkpyit6uwwgcrvnl44zsx7jbcbkl6bj3zua2h6lu76doayq.b32.i2p:6969/announce
 
 udp://thagoat.rocks:6969/announce
 
@@ -5707,6 +5711,8 @@ http://t3.leech.ie/announce
 http://taciturn-shadow.spb.ru:6969/announce
 
 http://tehconnection.eu:2790/announce
+
+http://teju4nkpyit6uwwgcrvnl44zsx7jbcbkl6bj3zua2h6lu76doayq.b32.i2p/announce
 
 http://thebytestore.co.uk:6969/announce
 
