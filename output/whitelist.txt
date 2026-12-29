@@ -2,7 +2,7 @@
 ! Title: Techroy23 Torrent Tracker Whitelist
 ! Description: Whitelisted domains
 ! Homepage: https://github.com/techroy23/torrent-tracker-hub
-! Updated: 12-28-2026
+! Updated: 12-29-2026
 
 @@||a.leopard-raws.org^$important
 @@||aaa.army^$important
@@ -716,6 +716,7 @@
 @@||tracker.1337x.org^$important
 @@||tracker.1h.is^$important
 @@||tracker.23794.top^$important
+@@||tracker.2550505.my^$important
 @@||tracker.3moredays.com^$important
 @@||tracker.4.babico.name.tr^$important
 @@||tracker.6.babico.name.tr^$important
