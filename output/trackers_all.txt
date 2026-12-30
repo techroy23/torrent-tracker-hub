@@ -154,6 +154,8 @@ udp://135.126.26.82:6969/announce
 
 udp://135.181.197.114:1337/announce
 
+udp://137.131.42.163:6969/announce
+
 udp://138.124.183.78:6969/announce
 
 udp://138.186.10.167:1337/announce
@@ -3364,6 +3366,8 @@ wss://tracker.openwebtorrent.com:443/announce
 
 wss://tracker.webtorrent.dev/announce
 
+wss://webtorrent.opentrackr.com/announce
+
 http://00.alarmasqueretaro.com:443/announce
 
 http://00.mercax.com:443/announce
@@ -5825,6 +5829,8 @@ http://tracker.004430.xyz:1337/announce
 http://tracker.1048576.cn:17272/announce
 
 http://tracker.23794.top:6969/announce
+
+http://tracker.2550505.my/announce
 
 http://tracker.acgnx.se/announce
 

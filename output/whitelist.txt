@@ -2,7 +2,7 @@
 ! Title: Techroy23 Torrent Tracker Whitelist
 ! Description: Whitelisted domains
 ! Homepage: https://github.com/techroy23/torrent-tracker-hub
-! Updated: 12-29-2026
+! Updated: 12-30-2026
 
 @@||a.leopard-raws.org^$important
 @@||aaa.army^$important
@@ -1270,6 +1270,7 @@
 @@||w.wwwww.wtf^$important
 @@||wambo.club^$important
 @@||web.open-tracker.cf^$important
+@@||webtorrent.opentrackr.com^$important
 @@||wegkxfcivgx.chickenkiller.com^$important
 @@||wegkxfcivgx.ydns.eu^$important
 @@||wepzone.net^$important

@@ -25,3 +25,5 @@ wss://tracker.openwebtorrent.com/announce
 wss://tracker.openwebtorrent.com:443/announce
 
 wss://tracker.webtorrent.dev/announce
+
+wss://webtorrent.opentrackr.com/announce
