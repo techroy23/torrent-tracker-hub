@@ -3020,6 +3020,8 @@ udp://tracker.startwork.cv:1337/announce
 
 udp://tracker.supertracker.net:1337/announce
 
+udp://tracker.swarm.vrma.dev:6969/announce
+
 udp://tracker.swateam.org.uk:2710/announce
 
 udp://tracker.sylphix.com:6969/announce
@@ -6969,6 +6971,8 @@ https://tracker.dutchtracking.com/announce
 https://tracker.dutchtracking.nl/announce
 
 https://tracker.edoardocolombo.eu:6969/announce
+
+https://tracker.enitin.xyz/announce
 
 https://tracker.ex.ua/announce
 
