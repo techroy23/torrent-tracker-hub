@@ -2,7 +2,7 @@
 ! Title: Techroy23 Torrent Tracker Whitelist
 ! Description: Whitelisted domains
 ! Homepage: https://github.com/techroy23/torrent-tracker-hub
-! Updated: 12-31-2026
+! Updated: 01-01-2027
 
 @@||a.leopard-raws.org^$important
 @@||aaa.army^$important
@@ -243,6 +243,7 @@
 @@||free.publictracker.xyz^$important
 @@||freedom.1776.ga^$important
 @@||freedomalternative.com^$important
+@@||freepbx-saltocasa.ddns.net^$important
 @@||freerainbowtables.com^$important
 @@||freetracker.i2p^$important
 @@||frp.v2fy.com00^$important
@@ -1253,6 +1254,7 @@
 @@||uraniumhexafluori.de^$important
 @@||us-tracker.publictracker.xyz^$important
 @@||utracker.ghostchu-services.top^$important
+@@||utracker.pbh-btn.com^$important
 @@||v1046920.hosted-by-vdsina.ru^$important
 @@||v2.iperson.xyz^$important
 @@||v6-tracker.0g.cx^$important

@@ -1964,6 +1964,8 @@ http://fleira.no:6969/announce
 
 http://fosstorrents.com:6969/announce
 
+http://freepbx-saltocasa.ddns.net:19000/announce
+
 http://freerainbowtables.com:6969/announce
 
 http://freetracker.i2p:7331/announce
